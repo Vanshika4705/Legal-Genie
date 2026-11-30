@@ -1,1 +1,1 @@
-# Legal-Genie
+# LegalGenie
